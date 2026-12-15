@@ -200,6 +200,13 @@ export const App: React.FC = () => {
     <div className="ss-shell">
       {/* Top 3D Charcoal Navigation Header */}
       <header className="ss-navbar">
+        <div className="ss-top-edge">
+          <div className="ss-roll-box" aria-label="Student roll number">
+            <span className="ss-roll-box__label">Roll No</span>
+            <span className="ss-roll-box__value">2601030090</span>
+          </div>
+        </div>
+
         <div className="ss-navbar__inner">
           <div className="ss-navbar__brand">
             <button
